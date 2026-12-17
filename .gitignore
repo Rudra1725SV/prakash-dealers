@@ -2,7 +2,19 @@
 .tmp/
 source/originals/
 node_modules/
+.tools/
+.venv/
+venv/
 __pycache__/
+*.py[cod]
+.pytest_cache/
+coverage/
+playwright-report/
+test-results/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
 *.log
 
 .env
@@ -12,6 +24,11 @@ __pycache__/
 *.key
 *.p12
 *.pfx
+.npmrc
+.pypirc
+.netrc
+id_rsa*
+id_ed25519*
 .vercel/
 dist/
 *.zip

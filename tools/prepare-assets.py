@@ -11,7 +11,7 @@ DATA=[
 ('skyline-kitchen','photo-1774716925788-5c4fc543d688','lARQpTdFM-s','Lukáš Parničan','lukas-parnican','https://unsplash.com/photos/modern-white-kitchen-with-built-in-appliances-and-island-seating-lARQpTdFM-s','Skyline Apartment','detail, living','White apartment kitchen with fitted appliances and island seating',(0.5,0.5)),
 ('skyline-bath','photo-1774716925765-d55848d8b157','EOlTxb9ZGAg','Lukáš Parničan','lukas-parnican','https://unsplash.com/photos/a-modern-corner-bathtub-with-a-small-plant-EOlTxb9ZGAg','Skyline Apartment','detail, living','Corner bathtub with a small plant in the same apartment',(0.5,0.55)),
 ('landscape','photo-1524435497396-7bc897fa8d97','4Pzn4SBYKIg','Dave Hoefler','dave-hoefler','https://unsplash.com/photos/forest-lake-near-on-mountain-4Pzn4SBYKIg',None,'location, philosophy','Misty river and woodland below Mount Si in Snoqualmie',(0.5,0.6)),
-('material','photo-1750056661722-8381f9012079','v8o8Fvxxnto','G (@visualsbying)','g','https://unsplash.com/photos/concrete-wall-texture-is-seen-up-close-v8o8Fvxxnto',None,'materials, philosophy, approach','Close-up of pale textured concrete with natural imperfections',(0.5,0.5)),
+('material','photo-1750056661722-8381f9012079','v8o8Fvxxnto','Ingmar (@visualsbying)','g','https://unsplash.com/photos/concrete-wall-texture-is-seen-up-close-v8o8Fvxxnto',None,'materials, philosophy, approach','Close-up of pale textured concrete with natural imperfections',(0.5,0.5)),
 ('interior','photo-1554995207-c18c203602cb','L7EwHkq1B2s','Kara Eads','kara-eads','https://unsplash.com/photos/living-room-L7EwHkq1B2s',None,'editorial interior inspiration, approach','Warm living room with leather sofa, plants and timber floor',(0.5,0.5))]
 
 def main():

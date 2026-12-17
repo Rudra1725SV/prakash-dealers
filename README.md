@@ -1,44 +1,56 @@
 # Prakash Dealers
 
-Reference-led, fictional architectural property portfolio. Static frontend with no runtime packages or paid services.
+A cinematic, responsive real estate frontend prototype built as a fictional architectural portfolio. **The properties are illustrative and are not offered for sale.** The inquiry flow is a demonstration: it does not send, save, or book anything.
 
-## Run on drive D
+**Live demo:** [prakash-dealers.vercel.app](https://prakash-dealers.vercel.app)
 
-From this project directory on drive D:
+## Features
+
+- Editorial homepage and four property studies with responsive photography.
+- Scroll-led chapters, subtle motion, and a reduced-motion/static mode (`?static`).
+- Keyboard-accessible navigation, image gallery, and sample-only inquiry dialog.
+- Self-hosted fonts and images; no analytics, tracking cookies, external scripts, or runtime packages.
+- Vercel production build that publishes only an explicit allowlist of files, verifies asset hashes, and applies security headers.
+
+## Technology
+
+HTML, CSS, and browser JavaScript power the site. Python standard library scripts generate the source pages and provide a local preview. Node.js standard library scripts create and test the production `dist/` output. There is no framework, database, API, serverless function, or npm install step.
+
+## Run locally
+
+Prerequisites: Git, Python 3.9+, and Node.js 22+ for the production build. Keep the clone on drive D if following this project's local workspace convention.
 
 ```powershell
-$env:PYTHONDONTWRITEBYTECODE='1'
-$env:TEMP=(Join-Path (Get-Location) '.tmp')
-$env:TMP=$env:TEMP
-New-Item -ItemType Directory -Force $env:TEMP | Out-Null
-python tools/build.py
-python tools/serve.py
+git clone https://github.com/Rudra1725SV/prakash-dealers.git
+cd prakash-dealers
+python -B tools/serve.py
 ```
 
-Open http://127.0.0.1:4173. Stop with Ctrl+C. The server binds only to loopback. `?static` disables narrative animation; `?debug` shows chapter/progress/loading information. Source files are served directly; no bundler needed.
+Open [http://127.0.0.1:4173](http://127.0.0.1:4173). Press Ctrl+C to stop. The preview binds only to the local loopback address. `./start-preview.ps1` uses port 4174 instead. The checked-in `frontend/` files and optimized assets are ready to serve; no download or package installation is needed.
 
-For the same port used during browser QA, run `./start-preview.ps1`, then open http://127.0.0.1:4174. All necessary assets are already downloaded; no installation is required.
+To regenerate pages after editing `tools/build.py` or `frontend/data/properties.json`, run `python -B tools/build.py`. To create and check the same static output used by Vercel:
 
-## Edit
+```powershell
+node security/build.mjs
+node security/test.mjs
+python -B tests/check_site.py
+```
 
-- `tools/build.py`: homepage and shared page templates.
-- `frontend/data/properties.json`: fictional property records.
-- `frontend/styles/main.css`: tokens, layout and responsive styling.
-- `frontend/scripts/main.js`: navigation, gallery, demo inquiry and motion.
-- `source/asset-manifest.json` and `source/asset-licenses.md`: image/font provenance.
-- `reference/`: measured audit, screenshots and limits.
-- `reports/`: QA and backend integration documentation.
+The production files appear in `dist/`, which is intentionally ignored by Git. `vercel.json` selects the build command and output directory. Do not add real customer data, payment handling, or submission endpoints to this demonstration without a separate security and privacy review.
 
-Run the build after changing templates or property data. All four detail pages are generated from one template and remain readable without JavaScript. Navigation and page content work without animation; the demo inquiry dialog and image enlargement require JavaScript, with a readable fallback inquiry notice.
+## Project layout
 
-No availability, ownership, address, pricing or regulatory claims are made. Stock photography illustrates fictional design narratives. No inquiry is sent or booked; form data is cleared after completion/close and never persisted. Replace fictional records and illustrative assets with authorized verified listing data before commercial use.
+| Path | Purpose |
+| --- | --- |
+| `frontend/` | Site pages, JavaScript, CSS, and optimized media |
+| `tools/build.py` | Shared page templates and fictional property content |
+| `source/asset-manifest.json` | Image provenance, variants, and usage notes |
+| `source/asset-licenses.md` | Photo and font credits and license details |
+| `security/` | Production build, security tests, audit records, and visual evidence |
+| `reference/` and `reports/` | Design measurements and quality assurance notes |
 
-## Dependencies
+## Assets and limitations
 
-Runtime: browser platform only; self-hosted fonts under OFL. Tooling: Python standard library for build/server/checks; Pillow for asset conversion and contact sheets (tooling only, not shipped to visitors). No GSAP, Three.js, Lenis, external image CDN, maps, analytics or AI runtime. Exact asset licenses are recorded separately.
+The photographs are credited on the site's Credits & Privacy page and in [`source/asset-licenses.md`](source/asset-licenses.md). They are used under the [Unsplash License](https://unsplash.com/license). Instrument Serif, Inter Tight, and Geist Mono are distributed with their SIL Open Font License notices. The original high-resolution masters are excluded from this repository.
 
-The site is live at https://prakash-dealers.vercel.app. Review `reports/acceptance.md` and `security/audit.md` for verification coverage and limitations.
-
-## Security and deployment
-
-Build with `node security/build.mjs`, verify with `node security/test.mjs` and `python -B tests/check_site.py`. This repository excludes original high-resolution masters; retain your original ZIP for those. The security reports record which local and deployed checks were completed, along with their limits.
+Image licenses do not establish property ownership, releases, or commercial listing rights. The site labels the homes as fictional and makes no claim about addresses, prices, availability, or endorsement. Review [`security/audit.md`](security/audit.md) for the security assessment and its limits. Some audit documents record earlier predeployment states; the live demo is deployed separately from this Git repository.
