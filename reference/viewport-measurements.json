@@ -1,0 +1,30 @@
+[
+  {
+    "h1": "67.625px",
+    "h2": "86.96px",
+    "height": 1080,
+    "heroHeight": 1080,
+    "width": 1920
+  },
+  {
+    "h1": "56px",
+    "h2": "72px",
+    "height": 768,
+    "heroHeight": 768,
+    "width": 1366
+  },
+  {
+    "h1": "56px",
+    "h2": "56px",
+    "height": 768,
+    "heroHeight": 768,
+    "width": 1024
+  },
+  {
+    "h1": "56px",
+    "h2": "56px",
+    "height": 1024,
+    "heroHeight": 1024,
+    "width": 768
+  }
+]

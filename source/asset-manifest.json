@@ -1,0 +1,551 @@
+[
+  {
+    "id": "courtyard",
+    "sourceUrl": "https://unsplash.com/es/fotos/casa-moderna-con-piscina-y-patio-b_79nOqf95I",
+    "creator": "Florian Schmidinger",
+    "downloadUrl": "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&dl=florian-schmidinger-b_79nOqf95I-unsplash.jpg",
+    "downloadDate": "2026-11-29",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "commercialUsePermission": "Yes, copyright license permits commercial use; no endorsement or ownership implied",
+    "attributionRequired": false,
+    "thirdPartyRights": "No model/property release documentation supplied. Illustrative design demonstration only; does not imply sale, ownership, endorsement or verified listing. Recognizable brands/artwork are not promoted.",
+    "type": "photography",
+    "aiGenerated": false,
+    "property": "Courtyard Residence",
+    "section": "hero, collection, detail, closing",
+    "original": {
+      "path": "source/originals/courtyard-full.jpg",
+      "width": 3729,
+      "height": 2486,
+      "bytes": 2626894
+    },
+    "variants": [
+      {
+        "path": "frontend/assets/images/courtyard-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 61220
+      },
+      {
+        "path": "frontend/assets/images/courtyard-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 213342
+      },
+      {
+        "path": "frontend/assets/images/courtyard-1920.webp",
+        "width": 1920,
+        "height": 1280,
+        "bytes": 553272
+      },
+      {
+        "path": "frontend/assets/images/courtyard-mobile.webp",
+        "width": 640,
+        "height": 854,
+        "bytes": 121584,
+        "crop": "3:4 focal-point crop"
+      }
+    ],
+    "focalPoint": {
+      "x": 0.52,
+      "y": 0.48
+    },
+    "altText": "Low modern glass pavilion opening onto a pool and terrace",
+    "modifications": [
+      "responsive resize",
+      "WebP compression",
+      "EXIF and location metadata omitted from distributed images",
+      "separate mobile focal crop"
+    ],
+    "continuity": "Single-source scene; do not combine with other properties"
+  },
+  {
+    "id": "grove",
+    "sourceUrl": "https://unsplash.com/photos/modern-cabin-with-large-windows-in-a-forest-setting-jeRoje2scas",
+    "creator": "Jeroen Overschie",
+    "downloadUrl": "https://images.unsplash.com/photo-1771065999704-e133689927d0?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&dl=jeroen-overschie-jeRoje2scas-unsplash.jpg",
+    "downloadDate": "2026-11-29",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "commercialUsePermission": "Yes, copyright license permits commercial use; no endorsement or ownership implied",
+    "attributionRequired": false,
+    "thirdPartyRights": "No model/property release documentation supplied. Illustrative design demonstration only; does not imply sale, ownership, endorsement or verified listing. Recognizable brands/artwork are not promoted.",
+    "type": "photography",
+    "aiGenerated": false,
+    "property": "Grove House",
+    "section": "collection, detail, approach",
+    "original": {
+      "path": "source/originals/grove-full.jpg",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 6040597
+    },
+    "variants": [
+      {
+        "path": "frontend/assets/images/grove-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 75364
+      },
+      {
+        "path": "frontend/assets/images/grove-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 271962
+      },
+      {
+        "path": "frontend/assets/images/grove-1920.webp",
+        "width": 1920,
+        "height": 1280,
+        "bytes": 676268
+      },
+      {
+        "path": "frontend/assets/images/grove-mobile.webp",
+        "width": 640,
+        "height": 854,
+        "bytes": 140490,
+        "crop": "3:4 focal-point crop"
+      }
+    ],
+    "focalPoint": {
+      "x": 0.69,
+      "y": 0.47
+    },
+    "altText": "Compact curved timber cabin in a quiet woodland clearing",
+    "modifications": [
+      "responsive resize",
+      "WebP compression",
+      "EXIF and location metadata omitted from distributed images",
+      "separate mobile focal crop"
+    ],
+    "continuity": "Single-source scene; do not combine with other properties"
+  },
+  {
+    "id": "pavilion",
+    "sourceUrl": "https://unsplash.com/photos/landscape-photo-of-2-storey-house-yFV39g6AZ5o",
+    "creator": "Stephan Bechert",
+    "downloadUrl": "https://images.unsplash.com/photo-1513584684374-8bab748fbf90?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&dl=stephan-bechert-yFV39g6AZ5o-unsplash.jpg",
+    "downloadDate": "2026-11-29",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "commercialUsePermission": "Yes, copyright license permits commercial use; no endorsement or ownership implied",
+    "attributionRequired": false,
+    "thirdPartyRights": "No model/property release documentation supplied. Illustrative design demonstration only; does not imply sale, ownership, endorsement or verified listing. Recognizable brands/artwork are not promoted.",
+    "type": "photography",
+    "aiGenerated": false,
+    "property": "Pavilion Villa",
+    "section": "collection, detail, closing",
+    "original": {
+      "path": "source/originals/pavilion-full.jpg",
+      "width": 4032,
+      "height": 2706,
+      "bytes": 1663448
+    },
+    "variants": [
+      {
+        "path": "frontend/assets/images/pavilion-640.webp",
+        "width": 640,
+        "height": 430,
+        "bytes": 42154
+      },
+      {
+        "path": "frontend/assets/images/pavilion-1200.webp",
+        "width": 1200,
+        "height": 805,
+        "bytes": 120152
+      },
+      {
+        "path": "frontend/assets/images/pavilion-1920.webp",
+        "width": 1920,
+        "height": 1289,
+        "bytes": 281844
+      },
+      {
+        "path": "frontend/assets/images/pavilion-mobile.webp",
+        "width": 640,
+        "height": 854,
+        "bytes": 58074,
+        "crop": "3:4 focal-point crop"
+      }
+    ],
+    "focalPoint": {
+      "x": 0.48,
+      "y": 0.5
+    },
+    "altText": "Two-storey Bauhaus-style house with warm windows in snowy blue dusk",
+    "modifications": [
+      "responsive resize",
+      "WebP compression",
+      "EXIF and location metadata omitted from distributed images",
+      "separate mobile focal crop"
+    ],
+    "continuity": "Single-source scene; do not combine with other properties"
+  },
+  {
+    "id": "skyline",
+    "sourceUrl": "https://unsplash.com/photos/modern-living-room-with-white-entertainment-unit-and-tv-NqIScyTd3NQ",
+    "creator": "Lukáš Parničan",
+    "downloadUrl": "https://images.unsplash.com/photo-1774716925810-e923c8206ed5?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&dl=lukas-parnican-NqIScyTd3NQ-unsplash.jpg",
+    "downloadDate": "2026-11-29",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "commercialUsePermission": "Yes, copyright license permits commercial use; no endorsement or ownership implied",
+    "attributionRequired": false,
+    "thirdPartyRights": "No model/property release documentation supplied. Illustrative design demonstration only; does not imply sale, ownership, endorsement or verified listing. Recognizable brands/artwork are not promoted.",
+    "type": "photography",
+    "aiGenerated": false,
+    "property": "Skyline Apartment",
+    "section": "collection, detail, coherent living sequence",
+    "original": {
+      "path": "source/originals/skyline-full.jpg",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 3347451
+    },
+    "variants": [
+      {
+        "path": "frontend/assets/images/skyline-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 23204
+      },
+      {
+        "path": "frontend/assets/images/skyline-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 61776
+      },
+      {
+        "path": "frontend/assets/images/skyline-1920.webp",
+        "width": 1920,
+        "height": 1280,
+        "bytes": 132006
+      },
+      {
+        "path": "frontend/assets/images/skyline-mobile.webp",
+        "width": 640,
+        "height": 854,
+        "bytes": 39446,
+        "crop": "3:4 focal-point crop"
+      }
+    ],
+    "focalPoint": {
+      "x": 0.45,
+      "y": 0.5
+    },
+    "altText": "Minimalist apartment living room with white cabinetry and natural light",
+    "modifications": [
+      "responsive resize",
+      "WebP compression",
+      "EXIF and location metadata omitted from distributed images",
+      "separate mobile focal crop"
+    ],
+    "continuity": "Same first-home apartment shoot documented in photographer captions"
+  },
+  {
+    "id": "skyline-kitchen",
+    "sourceUrl": "https://unsplash.com/photos/modern-white-kitchen-with-built-in-appliances-and-island-seating-lARQpTdFM-s",
+    "creator": "Lukáš Parničan",
+    "downloadUrl": "https://images.unsplash.com/photo-1774716925788-5c4fc543d688?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&dl=lukas-parnican-lARQpTdFM-s-unsplash.jpg",
+    "downloadDate": "2026-11-29",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "commercialUsePermission": "Yes, copyright license permits commercial use; no endorsement or ownership implied",
+    "attributionRequired": false,
+    "thirdPartyRights": "No model/property release documentation supplied. Illustrative design demonstration only; does not imply sale, ownership, endorsement or verified listing. Recognizable brands/artwork are not promoted.",
+    "type": "photography",
+    "aiGenerated": false,
+    "property": "Skyline Apartment",
+    "section": "collection, detail, coherent living sequence",
+    "original": {
+      "path": "source/originals/skyline-kitchen-full.jpg",
+      "width": 4000,
+      "height": 6000,
+      "bytes": 3341317
+    },
+    "variants": [
+      {
+        "path": "frontend/assets/images/skyline-kitchen-640.webp",
+        "width": 640,
+        "height": 960,
+        "bytes": 41888
+      },
+      {
+        "path": "frontend/assets/images/skyline-kitchen-1200.webp",
+        "width": 1200,
+        "height": 1800,
+        "bytes": 111916
+      },
+      {
+        "path": "frontend/assets/images/skyline-kitchen-1920.webp",
+        "width": 1920,
+        "height": 2880,
+        "bytes": 262920
+      },
+      {
+        "path": "frontend/assets/images/skyline-kitchen-mobile.webp",
+        "width": 640,
+        "height": 854,
+        "bytes": 39756,
+        "crop": "3:4 focal-point crop"
+      }
+    ],
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "altText": "White apartment kitchen with fitted appliances and island seating",
+    "modifications": [
+      "responsive resize",
+      "WebP compression",
+      "EXIF and location metadata omitted from distributed images",
+      "separate mobile focal crop"
+    ],
+    "continuity": "Same first-home apartment shoot documented in photographer captions"
+  },
+  {
+    "id": "skyline-bath",
+    "sourceUrl": "https://unsplash.com/photos/a-modern-corner-bathtub-with-a-small-plant-EOlTxb9ZGAg",
+    "creator": "Lukáš Parničan",
+    "downloadUrl": "https://images.unsplash.com/photo-1774716925765-d55848d8b157?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&dl=lukas-parnican-EOlTxb9ZGAg-unsplash.jpg",
+    "downloadDate": "2026-11-29",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "commercialUsePermission": "Yes, copyright license permits commercial use; no endorsement or ownership implied",
+    "attributionRequired": false,
+    "thirdPartyRights": "No model/property release documentation supplied. Illustrative design demonstration only; does not imply sale, ownership, endorsement or verified listing. Recognizable brands/artwork are not promoted.",
+    "type": "photography",
+    "aiGenerated": false,
+    "property": "Skyline Apartment",
+    "section": "collection, detail, coherent living sequence",
+    "original": {
+      "path": "source/originals/skyline-bath-full.jpg",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 3995157
+    },
+    "variants": [
+      {
+        "path": "frontend/assets/images/skyline-bath-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 21480
+      },
+      {
+        "path": "frontend/assets/images/skyline-bath-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 56314
+      },
+      {
+        "path": "frontend/assets/images/skyline-bath-1920.webp",
+        "width": 1920,
+        "height": 1280,
+        "bytes": 127872
+      },
+      {
+        "path": "frontend/assets/images/skyline-bath-mobile.webp",
+        "width": 640,
+        "height": 854,
+        "bytes": 32884,
+        "crop": "3:4 focal-point crop"
+      }
+    ],
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.55
+    },
+    "altText": "Corner bathtub with a small plant in the same apartment",
+    "modifications": [
+      "responsive resize",
+      "WebP compression",
+      "EXIF and location metadata omitted from distributed images",
+      "separate mobile focal crop"
+    ],
+    "continuity": "Same first-home apartment shoot documented in photographer captions"
+  },
+  {
+    "id": "landscape",
+    "sourceUrl": "https://unsplash.com/photos/forest-lake-near-on-mountain-4Pzn4SBYKIg",
+    "creator": "Dave Hoefler",
+    "downloadUrl": "https://images.unsplash.com/photo-1524435497396-7bc897fa8d97?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&dl=dave-hoefler-4Pzn4SBYKIg-unsplash.jpg",
+    "downloadDate": "2026-11-29",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "commercialUsePermission": "Yes, copyright license permits commercial use; no endorsement or ownership implied",
+    "attributionRequired": false,
+    "thirdPartyRights": "No model/property release documentation supplied. Illustrative design demonstration only; does not imply sale, ownership, endorsement or verified listing. Recognizable brands/artwork are not promoted.",
+    "type": "photography",
+    "aiGenerated": false,
+    "property": null,
+    "section": "location, philosophy",
+    "original": {
+      "path": "source/originals/landscape-full.jpg",
+      "width": 5496,
+      "height": 3664,
+      "bytes": 4149373
+    },
+    "variants": [
+      {
+        "path": "frontend/assets/images/landscape-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 41120
+      },
+      {
+        "path": "frontend/assets/images/landscape-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 149674
+      },
+      {
+        "path": "frontend/assets/images/landscape-1920.webp",
+        "width": 1920,
+        "height": 1280,
+        "bytes": 388718
+      },
+      {
+        "path": "frontend/assets/images/landscape-mobile.webp",
+        "width": 640,
+        "height": 854,
+        "bytes": 59308,
+        "crop": "3:4 focal-point crop"
+      }
+    ],
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.6
+    },
+    "altText": "Misty river and woodland below Mount Si in Snoqualmie",
+    "modifications": [
+      "responsive resize",
+      "WebP compression",
+      "EXIF and location metadata omitted from distributed images",
+      "separate mobile focal crop"
+    ],
+    "continuity": "Single-source scene; do not combine with other properties"
+  },
+  {
+    "id": "material",
+    "sourceUrl": "https://unsplash.com/photos/concrete-wall-texture-is-seen-up-close-v8o8Fvxxnto",
+    "creator": "G (@visualsbying)",
+    "downloadUrl": "https://images.unsplash.com/photo-1750056661722-8381f9012079?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&dl=g-v8o8Fvxxnto-unsplash.jpg",
+    "downloadDate": "2026-11-29",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "commercialUsePermission": "Yes, copyright license permits commercial use; no endorsement or ownership implied",
+    "attributionRequired": false,
+    "thirdPartyRights": "No model/property release documentation supplied. Illustrative design demonstration only; does not imply sale, ownership, endorsement or verified listing. Recognizable brands/artwork are not promoted.",
+    "type": "photography",
+    "aiGenerated": false,
+    "property": null,
+    "section": "materials, philosophy, approach",
+    "original": {
+      "path": "source/originals/material-full.jpg",
+      "width": 4160,
+      "height": 6240,
+      "bytes": 8140829
+    },
+    "variants": [
+      {
+        "path": "frontend/assets/images/material-640.webp",
+        "width": 640,
+        "height": 960,
+        "bytes": 145906
+      },
+      {
+        "path": "frontend/assets/images/material-1200.webp",
+        "width": 1200,
+        "height": 1800,
+        "bytes": 613448
+      },
+      {
+        "path": "frontend/assets/images/material-1920.webp",
+        "width": 1920,
+        "height": 2880,
+        "bytes": 1525332
+      },
+      {
+        "path": "frontend/assets/images/material-mobile.webp",
+        "width": 640,
+        "height": 854,
+        "bytes": 132124,
+        "crop": "3:4 focal-point crop"
+      }
+    ],
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "altText": "Close-up of pale textured concrete with natural imperfections",
+    "modifications": [
+      "responsive resize",
+      "WebP compression",
+      "EXIF and location metadata omitted from distributed images",
+      "separate mobile focal crop"
+    ],
+    "continuity": "Single-source scene; do not combine with other properties"
+  },
+  {
+    "id": "interior",
+    "sourceUrl": "https://unsplash.com/photos/living-room-L7EwHkq1B2s",
+    "creator": "Kara Eads",
+    "downloadUrl": "https://images.unsplash.com/photo-1554995207-c18c203602cb?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&dl=kara-eads-L7EwHkq1B2s-unsplash.jpg",
+    "downloadDate": "2026-11-29",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "commercialUsePermission": "Yes, copyright license permits commercial use; no endorsement or ownership implied",
+    "attributionRequired": false,
+    "thirdPartyRights": "No model/property release documentation supplied. Illustrative design demonstration only; does not imply sale, ownership, endorsement or verified listing. Recognizable brands/artwork are not promoted.",
+    "type": "photography",
+    "aiGenerated": false,
+    "property": null,
+    "section": "editorial interior inspiration, approach",
+    "original": {
+      "path": "source/originals/interior-full.jpg",
+      "width": 4708,
+      "height": 3139,
+      "bytes": 2244691
+    },
+    "variants": [
+      {
+        "path": "frontend/assets/images/interior-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 42278
+      },
+      {
+        "path": "frontend/assets/images/interior-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 106040
+      },
+      {
+        "path": "frontend/assets/images/interior-1920.webp",
+        "width": 1920,
+        "height": 1280,
+        "bytes": 208100
+      },
+      {
+        "path": "frontend/assets/images/interior-mobile.webp",
+        "width": 640,
+        "height": 854,
+        "bytes": 65142,
+        "crop": "3:4 focal-point crop"
+      }
+    ],
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "altText": "Warm living room with leather sofa, plants and timber floor",
+    "modifications": [
+      "responsive resize",
+      "WebP compression",
+      "EXIF and location metadata omitted from distributed images",
+      "separate mobile focal crop"
+    ],
+    "continuity": "Single-source scene; do not combine with other properties"
+  }
+]

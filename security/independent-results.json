@@ -1,0 +1,87 @@
+{
+  "checks": [
+    {
+      "test": "Build excludes qa-canary.txt",
+      "pass": true
+    },
+    {
+      "test": "Build excludes qa-canary.js",
+      "pass": true
+    },
+    {
+      "test": "Build excludes qa-canary.html",
+      "pass": true
+    },
+    {
+      "test": "Build rejects modified pinned asset",
+      "pass": true
+    },
+    {
+      "test": "Local headers match config /",
+      "pass": true
+    },
+    {
+      "test": "Local headers match config /properties/skyline.html",
+      "pass": true
+    },
+    {
+      "test": "Local headers match config /nonexistent",
+      "pass": true
+    },
+    {
+      "test": "Local output denies /.env",
+      "pass": true
+    },
+    {
+      "test": "Local output denies /.git/config",
+      "pass": true
+    },
+    {
+      "test": "Local output denies /source/asset-manifest.json",
+      "pass": true
+    },
+    {
+      "test": "Local output denies /security/build.mjs",
+      "pass": true
+    },
+    {
+      "test": "Local output denies /reports/acceptance.md",
+      "pass": true
+    },
+    {
+      "test": "Local output denies /frontend/index.html",
+      "pass": true
+    },
+    {
+      "test": "Local output denies /data/properties.json",
+      "pass": true
+    },
+    {
+      "test": "Local output denies /api",
+      "pass": true
+    },
+    {
+      "test": "Local output denies /admin",
+      "pass": true
+    },
+    {
+      "test": "Local output denies /assets/qa-canary.txt",
+      "pass": true
+    },
+    {
+      "test": "Local output denies /scripts/qa-canary.js",
+      "pass": true
+    },
+    {
+      "test": "Local output denies /properties/qa-canary.html",
+      "pass": true
+    },
+    {
+      "test": "Local static server rejects POST",
+      "pass": true
+    }
+  ],
+  "browser_blocker": null,
+  "complete": false,
+  "scope": "HTTP/build only"
+}

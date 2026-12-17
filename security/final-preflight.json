@@ -1,0 +1,180 @@
+{
+  "date": "2026-11-30",
+  "responsive": [
+    {
+      "brokenImages": [],
+      "fonts": "loaded",
+      "headings": [],
+      "overflow": false,
+      "path": "/index.html",
+      "width": 1440
+    },
+    {
+      "brokenImages": [],
+      "fonts": "loaded",
+      "headings": [],
+      "overflow": false,
+      "path": "/properties/courtyard.html",
+      "width": 1440
+    },
+    {
+      "brokenImages": [],
+      "fonts": "loaded",
+      "headings": [],
+      "overflow": false,
+      "path": "/properties/grove.html",
+      "width": 1440
+    },
+    {
+      "brokenImages": [],
+      "fonts": "loaded",
+      "headings": [],
+      "overflow": false,
+      "path": "/properties/skyline.html",
+      "width": 1440
+    },
+    {
+      "brokenImages": [],
+      "fonts": "loaded",
+      "headings": [],
+      "overflow": false,
+      "path": "/properties/pavilion.html",
+      "width": 1440
+    },
+    {
+      "brokenImages": [],
+      "fonts": "loaded",
+      "headings": [],
+      "overflow": false,
+      "path": "/credits.html",
+      "width": 1440
+    },
+    {
+      "brokenImages": [],
+      "fonts": "loaded",
+      "headings": [],
+      "overflow": false,
+      "path": "/index.html",
+      "width": 768
+    },
+    {
+      "brokenImages": [],
+      "fonts": "loaded",
+      "headings": [],
+      "overflow": false,
+      "path": "/properties/courtyard.html",
+      "width": 768
+    },
+    {
+      "brokenImages": [],
+      "fonts": "loaded",
+      "headings": [],
+      "overflow": false,
+      "path": "/properties/grove.html",
+      "width": 768
+    },
+    {
+      "brokenImages": [],
+      "fonts": "loaded",
+      "headings": [],
+      "overflow": false,
+      "path": "/properties/skyline.html",
+      "width": 768
+    },
+    {
+      "brokenImages": [],
+      "fonts": "loaded",
+      "headings": [],
+      "overflow": false,
+      "path": "/properties/pavilion.html",
+      "width": 768
+    },
+    {
+      "brokenImages": [],
+      "fonts": "loaded",
+      "headings": [],
+      "overflow": false,
+      "path": "/credits.html",
+      "width": 768
+    },
+    {
+      "brokenImages": [],
+      "fonts": "loaded",
+      "headings": [],
+      "overflow": false,
+      "path": "/index.html",
+      "width": 390
+    },
+    {
+      "brokenImages": [],
+      "fonts": "loaded",
+      "headings": [],
+      "overflow": false,
+      "path": "/properties/courtyard.html",
+      "width": 390
+    },
+    {
+      "brokenImages": [],
+      "fonts": "loaded",
+      "headings": [],
+      "overflow": false,
+      "path": "/properties/grove.html",
+      "width": 390
+    },
+    {
+      "brokenImages": [],
+      "fonts": "loaded",
+      "headings": [],
+      "overflow": false,
+      "path": "/properties/skyline.html",
+      "width": 390
+    },
+    {
+      "brokenImages": [],
+      "fonts": "loaded",
+      "headings": [],
+      "overflow": false,
+      "path": "/properties/pavilion.html",
+      "width": 390
+    },
+    {
+      "brokenImages": [],
+      "fonts": "loaded",
+      "headings": [],
+      "overflow": false,
+      "path": "/credits.html",
+      "width": 390
+    }
+  ],
+  "consoleErrors": [],
+  "csp": {
+    "results": {
+      "evalBlocked": true,
+      "fetchBlocked": true,
+      "inlineBlocked": true,
+      "handlerBlocked": true,
+      "externalScriptBlocked": true,
+      "formBlocked": true,
+      "baseBlocked": true
+    },
+    "violations": [
+      "script-src-elem",
+      "script-src-attr",
+      "script-src",
+      "script-src-elem",
+      "connect-src",
+      "base-uri",
+      "form-action"
+    ]
+  },
+  "flows": {
+    "mobileMenu": true,
+    "mobilePhoneDemo": true,
+    "desktopEmailDemo": true,
+    "consentRequired": true,
+    "reviewCleared": true,
+    "skylineGalleryNext": true,
+    "galleryEscape": true,
+    "livingTimeControl": true
+  }
+}

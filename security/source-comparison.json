@@ -1,0 +1,10 @@
+{
+  "unchanged_frontend_files": 47,
+  "changed_frontend_files": [
+    "frontend/index.html",
+    "frontend/properties/skyline.html",
+    "frontend/properties/courtyard.html",
+    "frontend/properties/pavilion.html",
+    "frontend/properties/grove.html"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "status": "partial-measured-reference-not-implementation-tokens",
+  "source": "https://tyshahello.win/",
+  "date": "2026-11-29",
+  "colors": {"paper":"#eae6de","stone":"#dcd5c9","dark":"#111110","ink":"#2e2d2b","mutedOnDark":"#c9c3b8"},
+  "fonts": {"display":"Instrument Serif","body":"Inter Tight","caption":"Geist Mono"},
+  "measuredDesktop": {"viewportWidth":1440,"viewportHeight":900,"gutterPx":20,"heroHeadingPx":56,"heroHeadingLineHeightPx":54.88,"commonSectionBottomPaddingPx":120},
+  "fontLicenseVerification": "Instrument Serif, Inter Tight and Geist Mono obtained from Google Fonts under SIL OFL 1.1; license notices preserved and distributed"
+}

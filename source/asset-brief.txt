@@ -1,0 +1,336 @@
+# AUTONOMOUS ASSET ACQUISITION, ART DIRECTION AND VISUAL QUALITY
+
+## 01. Responsibility
+
+The user will not provide photographs, videos, textures, fonts or other visual assets.
+
+You are responsible for researching, sourcing, curating, downloading, organizing, optimizing and integrating every asset required to complete the website.
+
+Act simultaneously as a creative director, architectural photography curator, asset researcher and frontend engineer.
+
+Do not stop development merely because assets have not been supplied.
+
+The finished website must contain actual high-quality visual assets, not empty placeholders, generic gradients, skeletons or broken image URLs.
+
+## 02. Reference-led asset research
+
+Complete the visual inspection of https://tyshahello.win/ before sourcing imagery.
+
+Study the reference's photographic direction, including:
+
+- Architectural styles.
+- Building materials.
+- Interior design.
+- Composition and framing.
+- Camera perspectives.
+- Subject positioning.
+- Negative space.
+- Lighting conditions.
+- Colour grading.
+- Image aspect ratios.
+- Visual atmosphere.
+- The relationship between imagery, typography and scrolling.
+
+Create an asset specification for every visual section based on these findings.
+
+Do not simply search for generic luxury real estate photography.
+
+Every asset should have a deliberate compositional purpose within the website.
+
+Do not download or reuse TYSHA's proprietary photographic assets, videos or branding without explicit permission.
+
+## 03. Asset sourcing hierarchy
+
+Use the following sourcing order:
+
+1. Genuine architectural photography with verified commercial-use permissions.
+2. Genuine architectural video footage with verified commercial-use permissions.
+3. Public-domain or appropriately Creative Commons-licensed assets.
+4. Photorealistic AI-generated imagery where suitable real imagery cannot be sourced.
+
+Approved discovery platforms include:
+
+- Unsplash.
+- Pexels.
+- Pixabay.
+- Openverse.
+- Wikimedia Commons, subject to individual asset licensing.
+- Other reputable sources offering verifiable commercial-use rights.
+
+Do not use Google Images as proof of licensing.
+
+Do not use photographs from competing real estate websites, architecture studios, Instagram, Pinterest or property listing platforms without appropriate authorization.
+
+Do not remove watermarks or bypass download restrictions.
+
+Use permitted download methods and comply with platform access conditions.
+
+## 04. Architectural art direction
+
+The visual identity must closely complement TYSHA's measured design language.
+
+Prioritize:
+
+- Contemporary minimalist architecture.
+- Brutalist and modernist influences where appropriate.
+- Natural stone.
+- Exposed concrete.
+- Warm timber.
+- Large architectural glazing.
+- Thoughtfully designed interiors.
+- Restrained landscaping.
+- Natural daylight.
+- Quiet architectural environments.
+- Editorial composition.
+- Credible residential spaces.
+
+Avoid:
+
+- Generic mansion photography.
+- Excessive gold decoration.
+- Artificial luxury imagery.
+- Oversaturated sunsets.
+- Unrealistic infinity pools.
+- Generic corporate stock photography.
+- Excessive HDR.
+- Artificial-looking interior lighting.
+- Visually inconsistent property collections.
+
+The website must resemble a professionally curated architectural publication.
+
+## 05. AI-generated asset requirements
+
+Use AI generation only if a suitable generation capability is actually available and its output is appropriate for commercial use.
+
+No additional subscription, paid API, purchased credits or paid image-generation service may be required.
+
+If AI generation is unavailable, continue using appropriately licensed real photographs.
+
+All generated imagery must meet professional architectural photography standards.
+
+The desired appearance is genuine on-location photography, not an architectural visualization, game environment or obvious AI-generated render.
+
+Use the following shared photographic direction, adapted individually for each scene:
+
+"Photorealistic editorial architectural photography of a physically plausible contemporary residential property, photographed on location using a professional full-frame architectural camera and tilt-shift lens. Accurate vertical lines, authentic construction details, realistic material imperfections, subtle variations in natural stone and timber, physically consistent shadows, believable reflections, restrained colour grading, natural dynamic range, realistic depth of field, carefully composed negative space, understated contemporary architecture. No excessive HDR, no artificial CGI gloss, no fantasy architecture, no distorted geometry, no text, no watermark."
+
+Adjust focal length, camera height, lighting, framing and materials according to each scene's intended website placement.
+
+## 06. Photorealism rejection criteria
+
+Reject generated assets exhibiting any of the following:
+
+- Distorted windows or doors.
+- Inconsistent structural geometry.
+- Impossible staircases.
+- Floating architectural elements.
+- Incorrect reflections.
+- Contradictory light sources.
+- Unnaturally perfect textures.
+- Excessively smooth surfaces.
+- Repeating vegetation patterns.
+- Malformed furniture.
+- Inconsistent room proportions.
+- Artificial atmospheric effects.
+- Unnatural human figures.
+- Visually implausible construction details.
+- Obvious CGI or video-game appearance.
+
+Inspect every generated image at full resolution before integrating it.
+
+Do not accept imagery merely because it looks impressive at thumbnail size.
+
+## 07. Property continuity
+
+Each featured fictional property must have its own coherent architectural identity.
+
+For example:
+
+Property A — Contemporary concrete courtyard residence.
+
+Property B — Timber and stone woodland retreat.
+
+Property C — Minimalist urban apartment.
+
+Property D — Modern landscaped pavilion villa.
+
+Every image assigned to one property should remain consistent in architecture, materials, windows, furniture, geometry and surroundings.
+
+Whenever possible, obtain multiple photographs from the same photographer's documented property shoot or architectural collection.
+
+Do not combine unrelated buildings and represent them as different photographs of the same property.
+
+If a coherent collection cannot be sourced, use a smaller gallery rather than a misleading one.
+
+For AI-generated property collections, establish an approved exterior reference image first. Use that image and subsequent approved views as references for additional scenes wherever the generation system supports reference conditioning.
+
+## 08. Required asset inventory
+
+Acquire sufficient imagery for:
+
+- Primary cinematic hero.
+- Architectural philosophy section.
+- Exterior perspectives.
+- Interior perspectives.
+- Material close-ups.
+- Location and neighbourhood imagery.
+- Featured property collection.
+- Individual property detail pages.
+- Living experience sequence.
+- Architectural process section.
+- Closing cinematic scene.
+- Mobile-specific crops.
+
+Determine the exact quantity and aspect ratios after inspecting the reference website.
+
+Prioritize quality and consistency over asset count.
+
+## 09. Cinematic motion assets
+
+If the reference requires moving imagery, first investigate whether suitable free architectural footage is available.
+
+Prefer genuine footage featuring:
+
+- Slow camera approaches.
+- Architectural walkthroughs.
+- Interior dolly movements.
+- Subtle natural vegetation movement.
+- Changes in daylight.
+- Controlled exterior perspectives.
+
+Avoid footage with excessive camera shake, abrupt cuts, artificial transitions or inconsistent architectural identity.
+
+If appropriate footage cannot be sourced without payment, reproduce the required visual effect using high-resolution still photographs, controlled transforms, masks, parallax, layered compositions or other browser-native techniques.
+
+Do not falsely claim that a still-image animation is genuine video footage.
+
+Do not compromise the entire website because a paid video-generation service is unavailable.
+
+## 10. Licensing and provenance
+
+Maintain an asset manifest for every downloaded or generated file.
+
+Record:
+
+- Asset identifier.
+- Original source URL.
+- Creator.
+- Original download location.
+- Download date.
+- Applicable licence.
+- Commercial-use permission.
+- Attribution requirements.
+- Relevant third-party rights or release restrictions.
+- Whether the asset is genuine photography or AI-generated.
+- Assigned property or website section.
+- Original resolution.
+- Optimized resolution.
+- File size.
+- Focal point.
+- Modifications performed.
+
+Save the records in:
+
+source/asset-manifest.json
+
+source/asset-licenses.md
+
+Do not include an asset in the final deliverable if its commercial-use status remains unresolved.
+
+Include attribution wherever required.
+
+## 11. Truthful property presentation
+
+Prakash Dealers is a fictional demonstration company.
+
+All fictional properties and illustrative imagery must be identified appropriately.
+
+AI-generated architectural imagery may be photorealistic, but must never be represented as verified photography of an existing property.
+
+Stock photographs must not imply that Prakash Dealers owns, represents or currently offers the photographed property for sale.
+
+Use discreet but clear labels such as "Illustrative property" or "Conceptual architectural visualization" wherever necessary.
+
+Do not fabricate property ownership, availability, pricing, addresses or regulatory registrations.
+
+Before converting this demonstration into an actual commercial property listing website, replace illustrative imagery and fictional property details with authorized and verified information.
+
+## 12. Asset optimization
+
+Download approved assets locally.
+
+Do not depend on externally hosted image URLs or image delivery APIs during normal operation.
+
+Preserve original files separately.
+
+Create optimized desktop, tablet and mobile variants.
+
+Use WebP or AVIF where appropriate.
+
+Maintain architectural detail and accurate colour reproduction.
+
+Use intentional focal-point cropping rather than indiscriminate centre cropping.
+
+Implement responsive image loading, critical asset preloading and below-the-fold lazy loading.
+
+Strip unnecessary private or location metadata from distributed image files while retaining separate provenance and attribution records.
+
+No recurring image-hosting subscription may be necessary.
+
+## 13. Visual quality assurance
+
+Create asset contact sheets before integrating the final collection.
+
+Group assets by website section and property identity.
+
+Evaluate:
+
+- Photographic realism.
+- Architectural continuity.
+- Colour consistency.
+- Lighting.
+- Composition.
+- Material quality.
+- Licensing.
+- Desktop and mobile suitability.
+- Compatibility with the reference website's visual language.
+
+Replace weak or inconsistent imagery independently.
+
+Save the review sheets and selection rationale in:
+
+reports/asset-qa/
+
+Do not require the user to approve every ordinary asset selection.
+
+Only request approval where expenditure, unresolved usage rights or a significant change in creative direction is involved.
+
+## 14. Financial constraints
+
+The asset acquisition pipeline must operate without additional mandatory subscriptions.
+
+Do not purchase:
+
+- Stock photography.
+- Stock footage.
+- Font licences.
+- AI generation credits.
+- Image-processing APIs.
+- Premium CDN plans.
+- Asset management subscriptions.
+
+If a reference font requires a commercial licence, select the closest legally usable free alternative after comparing typography metrics.
+
+If a paid service would materially improve the result, document it as an optional enhancement and continue with a free alternative.
+
+## 15. Completion standard
+
+The finished website must feel visually coherent, intentionally art-directed and professionally photographed.
+
+No section should appear unfinished because the user did not supply assets.
+
+Do not deliver a website populated with arbitrary stock imagery simply to satisfy implementation requirements.
+
+The final imagery should support the website's architectural storytelling, complement its typography and participate meaningfully in its scrolling and cinematic interactions.
+
+The objective is to produce an original, visually convincing Prakash Dealers real estate experience while preserving the sophisticated design and motion characteristics established through the TYSHA reference audit.

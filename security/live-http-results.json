@@ -1,0 +1,72 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "url": "https://prakash-dealers.vercel.app/",
+    "headersMatch": true,
+    "mismatches": {}
+  },
+  {
+    "path": "/properties/skyline.html",
+    "status": 200,
+    "url": "https://prakash-dealers.vercel.app/properties/skyline.html",
+    "headersMatch": true,
+    "mismatches": {}
+  },
+  {
+    "path": "/credits.html",
+    "status": 200,
+    "url": "https://prakash-dealers.vercel.app/credits.html",
+    "headersMatch": true,
+    "mismatches": {}
+  },
+  {
+    "path": "/not-found-check",
+    "status": 404,
+    "url": "https://prakash-dealers.vercel.app/not-found-check",
+    "headersMatch": true,
+    "mismatches": {}
+  },
+  {
+    "path": "/.env.local",
+    "status": 404,
+    "url": "https://prakash-dealers.vercel.app/.env.local",
+    "headersMatch": true,
+    "mismatches": {}
+  },
+  {
+    "path": "/.git/config",
+    "status": 404,
+    "url": "https://prakash-dealers.vercel.app/.git/config",
+    "headersMatch": true,
+    "mismatches": {}
+  },
+  {
+    "path": "/security/audit.md",
+    "status": 404,
+    "url": "https://prakash-dealers.vercel.app/security/audit.md",
+    "headersMatch": true,
+    "mismatches": {}
+  },
+  {
+    "path": "/__audit/probes.html",
+    "status": 404,
+    "url": "https://prakash-dealers.vercel.app/__audit/probes.html",
+    "headersMatch": true,
+    "mismatches": {}
+  },
+  {
+    "path": "/data/properties.json",
+    "status": 404,
+    "url": "https://prakash-dealers.vercel.app/data/properties.json",
+    "headersMatch": true,
+    "mismatches": {}
+  },
+  {
+    "path": "/source/asset-manifest.json",
+    "status": 404,
+    "url": "https://prakash-dealers.vercel.app/source/asset-manifest.json",
+    "headersMatch": true,
+    "mismatches": {}
+  }
+]

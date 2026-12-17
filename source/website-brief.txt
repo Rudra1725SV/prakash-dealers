@@ -1,0 +1,1127 @@
+# PRAKASH DEALERS
+## Cinematic Real Estate Website — Frontend Engineering Master Specification
+
+### PRIMARY OBJECTIVE
+
+Build an exceptional, cinematic, editorial real estate website for a fictional premium real estate company named **Prakash Dealers**.
+
+Primary visual and interaction reference:
+
+https://tyshahello.win/
+
+The objective is to recreate the reference website's visual language, typographic hierarchy, colour relationships, spatial composition, scrolling experience, transitions, interaction quality, animation choreography and overall craftsmanship as closely as possible, while replacing its identity, subject matter, written content, photography and business proposition with those of Prakash Dealers.
+
+This must feel like a bespoke, professionally art-directed architectural website rather than a conventional real estate template.
+
+The website represents a curated property advisory and real estate business specializing in thoughtfully selected residential properties, apartments, villas and premium living spaces.
+
+The central narrative is:
+
+**Discovery → Understanding → Selection → Experience → Ownership**
+
+The visitor should feel that they are progressing through an architectural exhibition that gradually becomes a personalized property discovery experience.
+
+This assignment concerns frontend development only. A separately engineered, secure backend will be integrated later.
+
+---
+
+## 01. REFERENCE WEBSITE INSPECTION
+
+Before writing implementation code, perform a comprehensive visual and technical inspection of the reference website using an interactive browser.
+
+Do not rely on its HTML text, a single screenshot or a general description.
+
+Inspect the homepage and accessible property detail pages at the following viewport sizes:
+
+- 1920 × 1080
+- 1440 × 900
+- 1366 × 768
+- 1024 × 768
+- 768 × 1024
+- 390 × 844
+
+Capture the initial page state, every major scroll section, significant intermediate animation states, the final section and all relevant interaction states.
+
+Record a continuous scroll-through of the reference website where browser capabilities permit.
+
+Inspect publicly available browser-computed styles and rendered behaviour. Do not bypass access restrictions or retrieve private information.
+
+Determine and document:
+
+### Typography
+
+- Actual font family names.
+- Font weights and styles.
+- Headline sizing.
+- Body text sizing.
+- Letter spacing.
+- Line heights.
+- Responsive typography behaviour.
+- Capitalization conventions.
+- Editorial captions.
+- Numerical typography.
+- Navigation typography.
+- Text alignment and line-breaking behaviour.
+
+### Colour system
+
+Extract verified colour values for:
+
+- Primary background.
+- Alternate backgrounds.
+- Primary text.
+- Secondary text.
+- Muted captions.
+- Accent colours.
+- Hairlines and borders.
+- Interactive elements.
+- Hover states.
+- Navigation states.
+- Image overlays.
+- Any scroll-driven colour transitions.
+
+Record the exact measured values rather than estimating them visually.
+
+### Spatial system
+
+Determine:
+
+- Maximum content widths.
+- Page gutters.
+- Grid structure.
+- Column widths.
+- Section heights.
+- Vertical spacing.
+- Image aspect ratios.
+- Image placement.
+- Negative space.
+- Alignment relationships.
+- Header and footer positioning.
+- Mobile layout changes.
+
+### Motion system
+
+Inspect and document every meaningful animation:
+
+- Initial loading and entrance sequence.
+- Navigation entrances and exits.
+- Hero image movement.
+- Scroll-driven transformations.
+- Sticky sections.
+- Pinned sections.
+- Parallax layers.
+- Image masks.
+- Text reveals.
+- Section transitions.
+- Progress indicators.
+- Numerical transitions.
+- Hover animations.
+- Cursor interactions.
+- Gallery behaviour.
+- Property card transitions.
+- Closing section choreography.
+- Mobile-specific interactions.
+
+For each animation, establish its trigger, start state, end state, scroll range, duration, easing, transform origin, responsive behaviour and reverse-scroll behaviour.
+
+Determine whether the effect is tied directly to scrolling or triggered by entering a viewport.
+
+Do not invent effects that are absent from the reference.
+
+Save findings in:
+
+```text
+prakash-dealers/
+  reference/
+    visual-audit.md
+    design-tokens.json
+    motion-audit.md
+    section-map.md
+    screenshots/
+```
+
+Classify findings as verified, inferred or unverified.
+
+If the reference cannot be rendered interactively, report the limitation and request screenshots or a scroll recording before claiming exact visual fidelity.
+
+Present the completed reference audit before proceeding with implementation.
+
+---
+
+## 02. PROJECT ORGANIZATION
+
+Create the website inside its own isolated project directory.
+
+```text
+prakash-dealers/
+├── reference/
+├── source/
+│   ├── originals/
+│   ├── asset-manifest.json
+│   └── decisions.md
+├── frontend/
+│   ├── index.html
+│   ├── properties/
+│   ├── assets/
+│   │   ├── images/
+│   │   ├── videos/
+│   │   ├── fonts/
+│   │   └── sequences/
+│   ├── styles/
+│   ├── scripts/
+│   └── data/
+├── tools/
+├── tests/
+├── reports/
+├── README.md
+└── AGENTS.md
+```
+
+Never modify unrelated projects in the repository.
+
+Preserve all original assets.
+
+Keep large source videos, intermediate files and generated image sequences outside version control where appropriate.
+
+Do not publish, deploy or commit changes without authorization.
+
+---
+
+## 03. BRAND IDENTITY
+
+Brand name:
+
+**PRAKASH DEALERS**
+
+Brand positioning:
+
+A curated real estate advisory focused on exceptional properties, thoughtful locations and informed ownership decisions.
+
+Primary headline:
+
+**Places worth  
+calling home.**
+
+Secondary copy:
+
+Discover thoughtfully selected properties where architecture, location and everyday life come together.
+
+The writing should be understated, architectural, intelligent and confident.
+
+Avoid:
+
+- Generic luxury marketing language.
+- Excessive claims about exclusivity.
+- Unverified investment promises.
+- Artificial urgency.
+- Fake testimonials.
+- Invented company achievements.
+- Unsupported property prices.
+- Fake regulatory registrations.
+
+Use only fictional demonstration information until actual company and property details are supplied.
+
+Do not copy TYSHA's brand name, logo, written copy, property identities or proprietary visual assets.
+
+Create an original Prakash Dealers wordmark using the measured typographic principles of the reference.
+
+---
+
+## 04. DESIGN LANGUAGE
+
+The reference website is the primary authority for visual design.
+
+Use its measured colour palette, typographic relationships, grid proportions, spacing system, editorial rhythm and interaction principles.
+
+Do not substitute a generic luxury real estate aesthetic.
+
+Do not automatically introduce gold accents, gradient backgrounds, glassmorphism, shadows, ornamental borders or excessive rounded cards unless the reference audit establishes their presence.
+
+The intended design character is:
+
+- Architectural.
+- Editorial.
+- Restrained.
+- Image-led.
+- Spacious.
+- Precise.
+- Cinematic.
+- Material-conscious.
+
+Create a centralized design-token system after the reference audit.
+
+```css
+:root {
+  --color-background-primary: ...;
+  --color-background-alternate: ...;
+  --color-text-primary: ...;
+  --color-text-secondary: ...;
+  --color-accent: ...;
+  --color-hairline: ...;
+
+  --font-display: ...;
+  --font-body: ...;
+  --font-caption: ...;
+
+  --page-gutter: ...;
+  --section-spacing: ...;
+  --content-max-width: ...;
+}
+```
+
+Populate these values with measured reference values or explicitly approved equivalents.
+
+Never leave placeholder tokens in the finished application.
+
+---
+
+## 05. GLOBAL NAVIGATION
+
+Reconstruct the reference website's navigation composition, alignment, typography, positioning, entrance behaviour and scrolling transitions.
+
+Use the following navigation destinations:
+
+- Properties
+- Our Approach
+- About
+- Contact
+
+Primary conversion action:
+
+**Arrange a Viewing**
+
+Include an understated brand location or operational label only when company information is supplied.
+
+If the reference includes persistent chapter indicators, changing numerical information or contextual navigation elements, recreate their behaviour using meaningful Prakash Dealers information.
+
+For example, replace acoustic progression with a property discovery chapter indicator.
+
+```text
+01 / 10 — Discover
+02 / 10 — Evaluate
+03 / 10 — Select
+...
+10 / 10 — Enquire
+```
+
+Do not fabricate environmental measurements or pretend that decorative numbers represent live property data.
+
+The navigation must remain accessible, functional and visually legible throughout the experience.
+
+---
+
+## 06. HERO — THE ARRIVAL
+
+The hero is the principal architectural impression.
+
+Match the reference website's opening composition, including its verified image positioning, headline proportions, navigation relationship, supporting metadata, whitespace and entrance animations.
+
+Use a user-provided architectural image or film depicting an exceptional residential property.
+
+The first impression should communicate:
+
+- Architectural quality.
+- A sense of place.
+- Believable material textures.
+- Natural illumination.
+- Understated premium living.
+
+Hero headline:
+
+**Places worth  
+calling home.**
+
+Supporting text:
+
+A considered collection of homes, spaces and locations for the way you want to live.
+
+Primary action:
+
+**Explore Properties**
+
+Secondary action:
+
+**Arrange a Viewing**
+
+Where the reference uses small photographic labels, metadata or editorial captions, reproduce the design pattern using our own asset descriptions.
+
+Recreate observed image movement, text entrances and scroll transitions with independently implemented code.
+
+If the hero expands, contracts, changes crop or becomes pinned during scrolling, reproduce the measured transformation.
+
+Do not add an arbitrary 3D object, rotating globe, animated book or decorative WebGL effect.
+
+The hero should behave like the reference, not like an unrelated cinematic website.
+
+---
+
+## 07. THE STORY — TEN CHAPTERS
+
+The homepage must operate as one coherent property discovery narrative.
+
+Each chapter should inherit the reference website's corresponding compositional and motion principles while communicating original real estate content.
+
+### CHAPTER 01 — PHILOSOPHY
+
+Headline:
+
+**A property is more than an address.**
+
+Introduce the belief that the quality of a home depends on its surroundings, design, accessibility and suitability for everyday life.
+
+Use inline architectural images within large editorial statements if this treatment is confirmed in the reference.
+
+Potential assets:
+
+- Architectural entrance.
+- Material detail.
+- Neighbourhood landscape.
+
+Reproduce the reference's text wrapping, image alignment and section entrance behaviour.
+
+### CHAPTER 02 — WHAT MAKES A HOME
+
+Headline:
+
+**The details make the difference.**
+
+Replace acoustic measurements with meaningful property evaluation dimensions:
+
+- Location.
+- Spatial planning.
+- Construction quality.
+- Natural light.
+- Everyday connectivity.
+
+Present these through a reference-matched editorial comparison, numerical composition or structured list.
+
+Do not invent property ratings or technical measurements.
+
+Use a large supporting architectural image and contextual captions.
+
+### CHAPTER 03 — OUR APPROACH
+
+Headline:
+
+**Good properties are discovered with intention.**
+
+Present four property selection principles:
+
+01 — Location  
+Understanding the neighbourhood and its connectivity.
+
+02 — Architecture  
+Evaluating spatial planning, materials and design.
+
+03 — Practicality  
+Considering maintenance, accessibility and daily requirements.
+
+04 — Ownership  
+Supporting informed property decisions and appropriate due diligence.
+
+Each principle receives a dedicated architectural image.
+
+Match the reference's card layout, image dimensions, caption positioning and scroll behaviour.
+
+### CHAPTER 04 — LOCATION
+
+Headline:
+
+**Connected to what matters.**
+
+Show how a property relates to daily life.
+
+Present location information through:
+
+- Schools.
+- Healthcare.
+- Business districts.
+- Transport.
+- Essential services.
+- Neighbourhood amenities.
+
+If actual location information is unavailable, use clearly marked demonstration data or omit numerical travel times.
+
+Recreate the reference's location-section layout and accompanying landscape imagery.
+
+Avoid introducing paid map services or mandatory external mapping APIs.
+
+### CHAPTER 05 — PROPERTY COLLECTION
+
+Headline:
+
+**Spaces to discover.**
+
+Present a curated collection of properties.
+
+Suggested fictional demonstration identities:
+
+- The Courtyard Residence.
+- The Grove House.
+- The Skyline Apartment.
+- The Pavilion Villa.
+
+Each property record may contain:
+
+- Property name.
+- Location.
+- Property category.
+- Area.
+- Bedrooms.
+- Availability.
+- Cover image.
+- Short description.
+
+Only display prices and availability claims when appropriately supported.
+
+Use the reference website's property presentation rhythm rather than a generic grid of rounded real estate cards.
+
+Recreate its image reveal effects, hover interactions, caption hierarchy and property navigation behaviour.
+
+Each active property card must open a functioning property detail page.
+
+### CHAPTER 06 — THE EXPERIENCE OF LIVING
+
+Headline:
+
+**A day in a place of your own.**
+
+Present a visual journey through a featured property.
+
+Suggested progression:
+
+06:00 — Morning light.  
+09:00 — Everyday rituals.  
+14:00 — Spaces to unwind.  
+18:00 — Evening warmth.  
+22:00 — A place to return to.
+
+Use corresponding user-provided images or film assets.
+
+If the reference uses a sticky image stage, scroll-controlled gallery, horizontally moving typography or timestamp synchronization, reproduce those behaviours.
+
+The changing images must remain synchronized with the active content.
+
+Maintain consistent architecture, room geometry, materials and visual identity throughout the sequence.
+
+Do not artificially transform different houses into one supposedly continuous property.
+
+### CHAPTER 07 — THE PROPERTY JOURNEY
+
+Headline:
+
+**From discovery to ownership.**
+
+Present five stages:
+
+01 — Understand your requirements.  
+02 — Curate suitable properties.  
+03 — Arrange private viewings.  
+04 — Support property evaluation.  
+05 — Coordinate the next steps.
+
+Reproduce the reference's process-section composition, numerical hierarchy and interaction patterns.
+
+Do not suggest that legal title verification, financing or transaction completion is guaranteed.
+
+### CHAPTER 08 — BUYER PERSPECTIVES
+
+Create an editorial section explaining common buyer priorities and considerations.
+
+If genuine approved testimonials are supplied, present them using the reference website's testimonial styling.
+
+Otherwise, use informational statements rather than invented quotations attributed to imaginary customers.
+
+### CHAPTER 09 — ABOUT PRAKASH DEALERS
+
+Introduce the company's intended approach to property advisory.
+
+Emphasize considered selection, transparent communication and practical property understanding.
+
+If verified business statistics are supplied, display them using the reference's numerical layout.
+
+Do not fabricate transaction counts, years of experience, office locations or professional certifications.
+
+### CHAPTER 10 — PRIVATE VIEWING
+
+Headline:
+
+**Find a place that feels like yours.**
+
+Use a strong closing architectural image.
+
+Match the reference's final section composition, photographic treatment, motion and visual pacing.
+
+Primary action:
+
+**Arrange a Private Viewing**
+
+Allow the closing scene to settle before introducing the final inquiry interaction.
+
+The conclusion should feel like the completion of the narrative rather than an abrupt commercial advertisement.
+
+---
+
+## 08. PROPERTY DETAIL PAGES
+
+Inspect the reference website's individual property pages separately.
+
+Reconstruct their editorial layout and scrolling principles for our own properties.
+
+Each property detail page should contain:
+
+- Cinematic opening image.
+- Property title.
+- Location and category.
+- Verified or clearly marked demonstration specifications.
+- Property overview.
+- Architectural and interior photography.
+- Spatial planning.
+- Floor plans, if supplied.
+- Materials and features.
+- Location information.
+- Property gallery.
+- Viewing inquiry.
+- Navigation to the next property.
+
+Create a reusable property-page structure driven by structured local data.
+
+Do not duplicate all page logic for each property.
+
+The entire property collection must share one design system and motion system.
+
+---
+
+## 09. ASSETS — PROVIDED BY THE USER
+
+The user will supply the architectural photographs, videos, property imagery, branding resources and potentially font files.
+
+Treat supplied assets as the authoritative visual source.
+
+Do not generate or purchase additional assets without approval.
+
+Do not call Higgsfield, Midjourney, Runway, stock image services or paid APIs automatically.
+
+Before implementation:
+
+1. Inventory every supplied asset.
+2. Identify its dimensions, aspect ratio, format and intended usage.
+3. Identify suitable hero and closing imagery.
+4. Group assets by property.
+5. Evaluate visual consistency.
+6. Identify missing scene requirements.
+7. Identify suitable focal points for desktop and mobile crops.
+
+Create an asset manifest containing:
+
+```json
+{
+  "id": "",
+  "source": "",
+  "type": "",
+  "property": "",
+  "section": "",
+  "width": 0,
+  "height": 0,
+  "focalPoint": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "altText": "",
+  "rightsStatus": ""
+}
+```
+
+Confirm usage rights before public commercial deployment.
+
+Never overwrite original assets.
+
+If an essential asset is missing, identify its exact required composition and continue with a clearly marked development placeholder where practical.
+
+Do not silently substitute unrelated stock photography.
+
+---
+
+## 10. ARCHITECTURAL VISUAL CONTINUITY
+
+Every image presented as belonging to the same property must remain consistent in:
+
+- Architecture.
+- Building geometry.
+- Window positioning.
+- Material finishes.
+- Interior layout.
+- Landscape.
+- Furniture.
+- Orientation.
+- Relative scale.
+
+If additional assets are later authorized for generation, use existing property assets as references.
+
+Show generated drafts before finalization.
+
+Suggested common visual direction:
+
+Photorealistic architectural editorial photography, natural material textures, realistic daylight, restrained colour grading, physically plausible geometry, intentional composition, quiet architectural atmosphere, no text, no watermark.
+
+Do not generate visually misleading representations of actual properties.
+
+Distinguish conceptual architectural renders from photographs of existing properties.
+
+---
+
+## 11. SCROLL AND MOTION ENGINE
+
+The motion system is a core product requirement, not a decorative enhancement.
+
+Reconstruct the reference website's scrolling experience from the completed motion audit.
+
+Prefer native scrolling and a lightweight, independently implemented animation architecture.
+
+Use HTML, CSS, JavaScript ES modules and browser-native animation capabilities wherever sufficient.
+
+Do not introduce GSAP, Three.js, Lenis or another large dependency unless a documented reference effect genuinely requires it and the user approves the dependency.
+
+Do not assume that the original PDF's single 2400vh sticky cinematic stage is appropriate for this website.
+
+If the reference uses independent section-level animations, implement independent section-level animations.
+
+If it uses a unified scroll timeline, reproduce that approach.
+
+Use one coordinated requestAnimationFrame loop for continuous scroll-dependent effects where practical.
+
+Separate:
+
+- Scroll measurement.
+- Normalized progress.
+- Animation calculations.
+- DOM rendering.
+- Asset loading.
+- Section state.
+- Interaction handling.
+
+Avoid uncontrolled animation loops, unnecessary layout recalculation and multiple systems competing for scroll position.
+
+Every scroll-driven effect must:
+
+- Start at the correct point.
+- End at the correct point.
+- Reverse consistently where the reference reverses.
+- Respond to resizing.
+- Preserve alignment.
+- Avoid unexpected jumps.
+- Remain synchronized with surrounding content.
+
+Maintain an explicit animation registry documenting measured timings and ranges.
+
+Implement sticky elements, pinning, parallax, opacity transitions, transforms, masks and typography reveals only where required by the reference.
+
+Do not hijack normal scrolling or prevent users from reaching content efficiently.
+
+---
+
+## 12. TYPOGRAPHY ENGINE
+
+Reproduce the exact reference font families when their identities are verified and legally usable font files are supplied.
+
+If those fonts are commercial and the user does not possess appropriate web embedding rights, identify suitable freely licensed alternatives.
+
+Do not extract or redistribute proprietary font files without permission.
+
+Self-host approved WOFF2 fonts.
+
+Use correct font weights, styles, preload configuration and fallback metrics.
+
+Typography must be rendered as semantic HTML, not flattened into images.
+
+Reproduce verified:
+
+- Heading proportions.
+- Line spacing.
+- Letter spacing.
+- Text masks.
+- Staggered entrances.
+- Editorial captions.
+- Numerical labels.
+- Responsive wrapping.
+- Hover transitions.
+
+Where the reference uses animated text reveals, ensure that the underlying text remains readable and accessible to assistive technologies.
+
+Avoid layout shifts when fonts load.
+
+---
+
+## 13. IMAGE AND VIDEO PERFORMANCE
+
+Optimize assets without destroying architectural detail.
+
+Create responsive image variants appropriate to desktop, tablet and mobile.
+
+Use WebP or AVIF where beneficial.
+
+Preserve photographic colour grading and consistent focal-point positioning.
+
+Lazy-load below-the-fold assets.
+
+Preload critical hero imagery and essential fonts.
+
+Avoid loading the entire property collection at startup.
+
+If supplied videos need scroll-controlled frame sequences, extract them only when necessary.
+
+For a five-second cinematic sequence, begin by evaluating approximately 121 frames, with separate desktop and mobile tiers.
+
+Target a maximum of approximately 12 MB per desktop sequence, reducing image quality or frame count where visual testing permits.
+
+Use:
+
+- Prioritized frame loading.
+- Limited concurrent requests.
+- Nearest-loaded-frame fallback.
+- Retry backoff.
+- Range-based preloading.
+- Memory cleanup for distant sequences.
+
+Do not allow black frames during normal scrolling.
+
+For ordinary image-based interactions, do not convert images into unnecessary frame sequences.
+
+Choose the simplest rendering method that achieves the reference's visual quality.
+
+---
+
+## 14. ASSET QUALITY ASSURANCE
+
+For any supplied or subsequently approved generated video sequence, create a contact sheet before integration.
+
+Check:
+
+- Frame continuity.
+- Unintended camera jumps.
+- Incorrect architectural transformations.
+- Duplicate objects.
+- Flickering textures.
+- Abrupt exposure changes.
+- Unexpected cross-dissolves.
+- Broken start-to-end transitions.
+
+For generated cinematic clips, implement quantitative frame-difference checks when appropriate.
+
+Use a 16-frame contact sheet and frame-difference graph as an initial review method.
+
+Calibrate automated thresholds using known cuts and dissolves before trusting them.
+
+Visually review all flagged frames.
+
+Do not treat automated passing scores as a substitute for visual inspection.
+
+Where two scenes are intended to connect seamlessly, verify matching framing, orientation and colour.
+
+Save review artifacts under:
+
+```text
+reports/asset-qa/
+```
+
+---
+
+## 15. LOADING AND OPENING EXPERIENCE
+
+Reconstruct the reference website's observed opening sequence.
+
+Measure:
+
+- Initial background.
+- Loading indicator, if present.
+- First visible text.
+- Image entrance.
+- Navigation entrance.
+- Transition into interactive scrolling.
+
+Do not introduce an arbitrary cinematic loading screen if the reference does not use one.
+
+Never artificially delay access to the website.
+
+If critical assets fail to load, display a readable fallback instead of an indefinite loading state.
+
+The website must become usable even if optional cinematic assets are unavailable.
+
+---
+
+## 16. PROPERTY INQUIRY EXPERIENCE
+
+Create a refined inquiry interaction consistent with the reference website.
+
+Suggested fields:
+
+- Full name.
+- Email or phone number.
+- Preferred contact method.
+- Property of interest.
+- Property requirements.
+- Optional viewing preference.
+
+Avoid collecting unnecessary personal information.
+
+For this frontend prototype:
+
+- No external data transmission.
+- No CRM integration.
+- No production database.
+- No payment functionality.
+- No live appointment booking.
+- No customer-data persistence.
+- No analytics or tracking by default.
+
+Perform local input validation for demonstration purposes.
+
+Clearly label the final submission as a demonstration.
+
+Do not falsely tell users that an inquiry was successfully delivered when no backend exists.
+
+Prepare a documented API integration boundary for future backend development.
+
+Frontend validation must not be represented as a security control sufficient for production.
+
+---
+
+## 17. FRONTEND SECURITY AND BACKEND READINESS
+
+Although this assignment is frontend-only, establish clear security boundaries.
+
+Do not expose:
+
+- API secrets.
+- Database credentials.
+- Payment credentials.
+- Administrative access tokens.
+- Private environment variables.
+
+Do not use hidden interface elements as access-control mechanisms.
+
+Do not store sensitive information in browser local storage.
+
+Render untrusted text safely.
+
+Avoid unsafe dynamic HTML insertion and unnecessary third-party scripts.
+
+Prepare the frontend so that future property data, inquiries, appointments and administrative operations can communicate through documented backend interfaces.
+
+Mark all current property information as mock or user-provided data as appropriate.
+
+Do not implement fake production authentication, authorization or payment verification in the frontend.
+
+The backend will be designed and independently security-tested in a later phase.
+
+---
+
+## 18. MOBILE EXPERIENCE
+
+Treat the reference website's mobile implementation as a separate design study.
+
+Do not simply shrink the desktop layout.
+
+Reproduce verified mobile adaptations:
+
+- Typography.
+- Image cropping.
+- Navigation.
+- Section ordering.
+- Grid changes.
+- Stacking behaviour.
+- Scroll pacing.
+- Reduced animation complexity.
+
+Maintain meaningful focal points for architectural photographs.
+
+Ensure:
+
+- No horizontal overflow.
+- No clipped headlines.
+- No obstructed content.
+- No accidental scroll locking.
+- No broken touch interactions.
+- Sufficient touch-target sizes.
+- Readable inquiry fields.
+
+Test both portrait and landscape orientations.
+
+---
+
+## 19. ACCESSIBILITY AND FALLBACKS
+
+The default website must remain a readable, functional architectural page without JavaScript animation.
+
+Provide:
+
+- Semantic HTML.
+- Appropriate heading hierarchy.
+- Meaningful alternative text.
+- Keyboard navigation.
+- Visible focus indicators.
+- Accessible menus and dialogs.
+- Appropriate colour contrast.
+- Reduced-motion support.
+
+Respect:
+
+```css
+@media (prefers-reduced-motion: reduce)
+```
+
+Provide a static mode accessible through:
+
+```text
+?static
+```
+
+In static mode, remove nonessential animation while retaining all content, navigation and inquiry functionality.
+
+If advanced rendering is introduced, provide suitable graceful fallbacks.
+
+A failed animation must never make content inaccessible.
+
+---
+
+## 20. SOFTWARE AND FINANCIAL CONSTRAINTS
+
+The website must be independently maintainable.
+
+No mandatory paid APIs, subscriptions, commercial animation services, paid hosting plans or proprietary runtime AI models.
+
+Use free, commercially appropriate software and verify relevant redistribution obligations.
+
+Do not depend on the continued availability of ChatGPT, Claude or Codex.
+
+Record all dependencies and licences.
+
+Prefer a lightweight frontend architecture that can be served locally and later integrated into an independently developed backend.
+
+Do not purchase anything.
+
+Show any proposed expenditure and obtain approval first.
+
+---
+
+## 21. DEBUGGING AND VISUAL VERIFICATION
+
+Implement a debug mode:
+
+```text
+?debug
+```
+
+Where appropriate, expose:
+
+- Current section.
+- Scroll position.
+- Normalized progress.
+- Active animation.
+- Active image sequence.
+- Asset loading status.
+- Frame position.
+
+Keep debug features out of the normal production interface.
+
+Capture screenshots at matching reference and implementation viewport sizes.
+
+Compare:
+
+- Typography proportions.
+- Colour values.
+- Grid relationships.
+- Image dimensions.
+- Spacing.
+- Section composition.
+- Motion states.
+
+Create side-by-side visual comparison sheets.
+
+Where the different original content or assets prevents exact pixel comparison, compare structural alignment, typographic scale, visual rhythm and interaction behaviour.
+
+Do not claim visual equivalence solely because the website appears attractive.
+
+---
+
+## 22. FINAL ACCEPTANCE TESTS
+
+Serve the website locally and verify it using a real browser.
+
+Test:
+
+- Desktop.
+- Tablet.
+- Mobile.
+- Initial page load.
+- Full downward scrolling.
+- Full upward scrolling.
+- Rapid scrolling.
+- Navigation links.
+- Property detail pages.
+- Gallery interactions.
+- Inquiry form.
+- Keyboard interaction.
+- Reduced motion.
+- Static mode.
+- Missing assets.
+- Slow network simulation.
+- Window resizing.
+- Browser console errors.
+
+Check for:
+
+- Layout shifts.
+- Broken images.
+- Jittering animations.
+- Incorrect layering.
+- Unreadable content.
+- Memory growth.
+- Unnecessary network requests.
+- Broken navigation.
+- Horizontal overflow.
+- Unexpected data transmission.
+
+Document which tests were executed, which passed, which failed and which could not be performed.
+
+Never claim an unexecuted test has passed.
+
+---
+
+## 23. REQUIRED DEVELOPMENT SEQUENCE
+
+Phase 1 — Reference inspection and design-system extraction.
+
+Phase 2 — User asset inventory and visual direction approval.
+
+Phase 3 — Section mapping and interaction specification.
+
+Phase 4 — Static layout and typography implementation.
+
+Phase 5 — Hero development.
+
+Phase 6 — Homepage motion implementation.
+
+Phase 7 — Property collection and detail pages.
+
+Phase 8 — Inquiry interface.
+
+Phase 9 — Responsive implementation.
+
+Phase 10 — Asset optimization.
+
+Phase 11 — Visual comparison and interaction verification.
+
+Phase 12 — Frontend security review and backend integration documentation.
+
+Do not begin by generating an attractive but unrelated website.
+
+Complete reference analysis before implementation.
+
+Do not treat this assignment as finished merely because the page renders successfully.
+
+The final result must demonstrate a coherent, original Prakash Dealers identity expressed through the closely matched design language, visual composition and interaction craftsmanship of the TYSHA reference website.
+
+Start by inspecting the reference website and producing the visual audit, verified design tokens, motion specification, section map and proposed asset requirements.
+
+Do not spend credits, generate replacement assets or build unrelated infrastructure without authorization.

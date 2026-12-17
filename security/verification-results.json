@@ -1,0 +1,194 @@
+[
+  {
+    "test": "Encode property markup in index.html",
+    "pass": true
+  },
+  {
+    "test": "Encode property markup in properties/courtyard.html",
+    "pass": true
+  },
+  {
+    "test": "Reject unsafe property filename",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\favicon.svg",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\fonts\\geist-mono.woff2",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\fonts\\geistmono-OFL.txt",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\fonts\\instrument-serif.woff2",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\fonts\\instrumentserif-OFL.txt",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\fonts\\inter-tight.woff2",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\fonts\\intertight-OFL.txt",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\courtyard-1200.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\courtyard-1920.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\courtyard-640.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\courtyard-mobile.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\grove-1200.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\grove-1920.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\grove-640.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\grove-mobile.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\interior-1200.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\interior-1920.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\interior-640.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\interior-mobile.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\landscape-1200.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\landscape-1920.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\landscape-640.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\landscape-mobile.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\material-1200.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\material-1920.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\material-640.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\material-mobile.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\pavilion-1200.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\pavilion-1920.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\pavilion-640.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\pavilion-mobile.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\skyline-1200.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\skyline-1920.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\skyline-640.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\skyline-bath-1200.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\skyline-bath-1920.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\skyline-bath-640.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\skyline-bath-mobile.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\skyline-kitchen-1200.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\skyline-kitchen-1920.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\skyline-kitchen-640.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\skyline-kitchen-mobile.webp",
+    "pass": true
+  },
+  {
+    "test": "Pinned asset assets\\images\\skyline-mobile.webp",
+    "pass": true
+  },
+  {
+    "test": "Audit fixtures absent",
+    "pass": true
+  },
+  {
+    "test": "No backend output",
+    "pass": true
+  }
+]

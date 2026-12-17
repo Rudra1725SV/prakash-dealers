@@ -1,0 +1,20 @@
+{
+  "results": {
+    "evalBlocked": true,
+    "fetchBlocked": true,
+    "inlineBlocked": true,
+    "handlerBlocked": true,
+    "externalScriptBlocked": true,
+    "formBlocked": true,
+    "baseBlocked": true
+  },
+  "violations": [
+    "script-src-elem",
+    "script-src-attr",
+    "script-src",
+    "script-src-elem",
+    "connect-src",
+    "base-uri",
+    "form-action"
+  ]
+}

@@ -1,0 +1,36 @@
+[
+  {
+    "view": "desktop",
+    "baseline_size": [
+      1425,
+      891
+    ],
+    "production_size": [
+      1425,
+      891
+    ],
+    "identical": true,
+    "mean_absolute_channel_difference": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "view": "mobile-hero",
+    "baseline_size": [
+      375,
+      811
+    ],
+    "production_size": [
+      375,
+      811
+    ],
+    "identical": true,
+    "mean_absolute_channel_difference": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+]
